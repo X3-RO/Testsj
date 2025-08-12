@@ -1,1 +1,47 @@
-
+[
+	{
+		"key": "pas",
+		"value": "61579089162144%3AQXLyrVGiqz",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2025-08-12T08:39:45.440Z",
+		"lastAccessed": "2025-08-12T08:39:45.440Z"
+	},
+	{
+		"key": "vpd",
+		"value": "v1%3B668x360x2",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2025-08-12T08:39:45.440Z",
+		"lastAccessed": "2025-08-12T08:39:45.440Z"
+	},
+	{
+		"key": "fr",
+		"value": "0ilCZCNh7TGM6I4YF.AWeYibgy63XuowWAOJi5SPUzoNkQs5yDNlsZXuOECiJRniFUTrg.BoTePy..AAA.0.0.Bomv3H.AWexh9jUmBzCT-q7UdvJkdahTCs",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2025-08-12T08:39:45.440Z",
+		"lastAccessed": "2025-08-12T08:39:45.440Z"
+	},
+	{
+		"key": "fbl_st",
+		"value": "100636436%3BT%3A29249799",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2025-08-12T08:39:45.440Z",
+		"lastAccessed": "2025-08-12T08:39:45.440Z"
+	},
+	{
+		"key": "wl_cbv",
+		"value": "v2%3Bclient_version%3A2891%3Btimestamp%3A1754987975",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2025-08-12T08:39:45.440Z",
+		"lastAccessed": "2025-08-12T08:39:45.440Z"
+	}
+]
